@@ -1,0 +1,29 @@
+[
+  {
+    "id": "box-4-4-4-4",
+    "name": "Box 4-4-4-4",
+    "inhale": 4,
+    "hold_in": 4,
+    "exhale": 4,
+    "hold_out": 4,
+    "description": "Equal 4-4-4-4 pattern, for quick break."
+  },
+    {
+    "id": "deep-4-7-8",
+    "name": "Deep 4-7-8",
+    "inhale": 4,
+    "hold_in": 7,
+    "exhale": 8,
+    "hold_out": 0,
+    "description": "Realaxing deep 4-7-8 pattern, often used before sleep."
+  },
+    {
+    "id": "calm-4-4-4",
+    "name": "Calm 4-4-4",
+    "inhale": 4,
+    "hold_in": 4,
+    "exhale": 4,
+    "hold_out": 0,
+    "description": "A simple calming 4-4-4 pattern."
+  }
+]
